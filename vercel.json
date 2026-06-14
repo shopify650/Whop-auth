@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "backend/api/auth/*.ts",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "backend/api/gating/*.ts",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "backend/api/checkout/*.ts",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "backend/api/portal/handler.ts",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "backend/api/health.ts",
+      "use": "@vercel/node"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/api/health",
+      "permanent": false
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/portal/(.*)",
+      "dest": "/backend/api/portal/handler"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/backend/api/$1"
+    }
+  ]
+}

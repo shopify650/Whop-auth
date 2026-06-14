@@ -1,0 +1,9 @@
+{
+  "id": "whopau",
+  "name": "WhopAuth — Whop + Framer",
+  "description": "Complete Whop authentication, content gating, embedded checkout, and customer portal for Framer.",
+  "modes": [
+    "canvas"
+  ],
+  "icon": "/icon.svg"
+}
