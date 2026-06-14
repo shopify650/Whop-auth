@@ -31,11 +31,11 @@
   ],
   "routes": [
     {
-      "src": "/api/portal/(.*)",
+      "src": "^/api/portal/(.*)$",
       "dest": "/backend/api/portal/handler"
     },
     {
-      "src": "/api/(.*)",
+      "src": "^/api/(.*)$",
       "dest": "/backend/api/$1"
     }
   ]
